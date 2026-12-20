@@ -8,9 +8,9 @@
 	 * secondary actions that only show their brand tint on hover.
 	 */
 	const links = [
-		{ href: 'https://t.me/+fNYCg8r1Jus0ZmI1', label: 'Gabung Telegram', icon: 'send' as const },
+		{ href: 'https://t.me/addlist/lJbZNhGiQps5NGU1', label: 'Gabung Telegram', icon: 'send' as const },
 		{ href: 'https://t.me/info_ChineseAnime3D/2', label: 'Traktir / Donasi', icon: 'coffee' as const },
-		{ href: 'https://www.snackvideo.com/HuangDonghua178', label: 'Snack Video', icon: 'video' as const }
+		{ href: 'https://i.ibb.co.com/xt2bQR1B/qris.jpg', label: 'Snack Video', icon: 'video' as const }
 	];
 </script>
 
